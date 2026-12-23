@@ -8,13 +8,13 @@
 
 > **🚨 SUSPECT A BREACH OR NEED EMERGENCY INCIDENT RESPONSE?**
 > Installing a patch does **not** remove existing web shells or stolen ASP.NET `machineKey` secrets. If your servers were exposed to the internet prior to patching, our DFIR team provides 24/7 rapid containment, forensic analysis, and infrastructure hardening.
-> 👉 **[Request an Emergency Audit & Containment]([https://your-company.com])** | 📧 **[security@your-company.com]** | 💬 **Telegram/Signal: [@your_handle]**
+
 
 ---
 
 ## 📌 Overview
 
-**NemesIIS-Shield** is an open-source defensive toolkit built by **[Your Company Name]** to help CISOs, DevOps, and Security Operations teams rapidly assess exposure, detect post-exploitation artifacts, and safely remediate the critical **NemesIIS** remote code execution vulnerability affecting Microsoft IIS and ASP.NET environments.
+**NemesIIS-Shield** is an open-source defensive toolkit built by NemesIIS-Shield  to help CISOs, DevOps, and Security Operations teams rapidly assess exposure, detect post-exploitation artifacts, and safely remediate the critical **NemesIIS** remote code execution vulnerability affecting Microsoft IIS and ASP.NET environments.
 
 ### Why Patching Alone Is Not Enough
 Because `CVE-2026-142748` allows attackers to extract cryptographic keys and execute arbitrary code, a standard Windows Update will leave your environment vulnerable if:
@@ -54,7 +54,7 @@ If no signs of compromise are detected and official Microsoft patches are applie
 
 ## 🏢 Enterprise Support & Managed Remediation
 
-Managing dozens of legacy IIS servers or investigating suspicious findings requires specialized expertise. **[Your Company Name]** offers fixed-fee and retainer services for organizations affected by NemesIIS:
+Managing dozens of legacy IIS servers or investigating suspicious findings requires specialized expertise. **NemesIIS-Shield** offers fixed-fee and retainer services for organizations affected by NemesIIS:
 
 | Service Tier | What's Included | Turnaround |
 | :--- | :--- | :--- |
@@ -62,7 +62,7 @@ Managing dozens of legacy IIS servers or investigating suspicious findings requi
 | **Full-Cycle Remediation & Hardening** | Patch deployment, safe key rotation, WAF tuning, and Zero-Trust IIS configuration. | 48–72 Hours |
 | **24/7 Incident Response (DFIR)** | Full breach containment, malware eradication, root-cause report, and legal/compliance support. | Immediate (< 1 hr) |
 
-👉 **[Book a Free 15-Minute Consultation with a Lead Security Engineer]([https://your-company.com])**
+👉 **[Book a Free 15-Minute Consultation with a Lead Security Engineer](NemesIIS-Shield)**
 
 ---
 
